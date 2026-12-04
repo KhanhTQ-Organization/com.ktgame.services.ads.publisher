@@ -1,6 +1,6 @@
 {
   "name": "com.ktgame.services.ads.publisher",
-  "version": "1.1.0",
+  "version": "1.0.0",
   "displayName": "com.ktgame.services.ads.publisher",
   "description": "Shared base for studio publisher extensions of com.ktgame.services.ads",
   "unity": "2022.3",
